@@ -1,0 +1,6 @@
+venta_id,cliente_id,producto,monto,fecha
+101,1, teclado , 45.50 ,2026-12-01
+102,1,MOUSE,20.00,2026-12-02
+103,1, monitor, 199.99,2026-12-03
+102,1,MOUSE,20.00,2026-12-02
+TOTAL GENERAL,,,265.49,
