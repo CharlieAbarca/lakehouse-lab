@@ -1,0 +1,1 @@
+# Instalación de la UI de DuckDB

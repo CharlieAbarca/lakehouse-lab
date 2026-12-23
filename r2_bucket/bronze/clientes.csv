@@ -1,4 +1,4 @@
-cliente,nombre,correo,ciudad
+cliente_id,nombre,correo,ciudad
 1, usuario1 , USUARIO1@Mail.com , san josé 
 1, usuario1 , USUARIO1@Mail.com , san josé 
 TOTAL GENERAL,,,
